@@ -1,3 +1,6 @@
+* Mon Dec 14 2026 Steven Pritchard <steve@sicura.us> - 1.2.5
+- Allow simp/ssh 12.x
+
 * Mon Dec 07 2026 Steven Pritchard <steve@sicura.us> - 1.2.4
 - Allow puppet/augeasproviders_ssh 8.x
 - Allow puppet/chrony 6.x
